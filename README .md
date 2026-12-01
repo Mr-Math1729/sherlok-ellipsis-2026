@@ -276,3 +276,9 @@ By the students of Indian Statistical Institute, Kolkata course B. Stat 1st year
 
 
 </div>
+
+## License
+
+This project is licensed under the GNU General Public License v3.0.
+
+[See the full license text](./LICENSE)
