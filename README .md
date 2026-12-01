@@ -1,5 +1,11 @@
 <div align="center">
 
+⚠️ This project has been made with heavy assistance from AI, aka vibecoded. Use at your risk. It has been tested on my machine using a local ai Gemma-4-e4b in lm-studio (llama.cpp) to parse the pdfs and give the judgement.
+
+
+</div>
+<div align="center">
+
 # 🔍 Blacklitt Accounting Sherlock
 
 ### AI-assisted forensic accounting for NSE-listed companies
@@ -32,6 +38,8 @@
 - [Team](#-team)
 
 ---
+
+
 
 ## 🕵️ What is Sherlock?
 
@@ -218,7 +226,27 @@ Also included in ```INSTRUCTIONS.md```
 
 ## 📥 Data Collection
 
-The `python_download/` folder contains our script for downloading company filings and data from **NSE**, giving us the raw annual reports that feed `pdf_parser.py`.
+The `python_download/` folder contains our script for downloading company filings and data from **NSE**, giving us the raw annual reports that feed `pdf_parser.py`. The script keeps the downloaded files in `python_download/real_fillings/`. But the python needs `python_download/company_universe.csv` with valid NSE company codes to work. An example company_universe.csv has been provided.
+<div>
+    You will need pandas and curl_cffi.
+    Run these commands in your terminal after changing directory to `./python_download`
+    
+```
+pip install requests pandas curl_cffi
+python download_filings.py --limit 3 --years 2025      # quick test
+python download_filings.py --years 2025 2026 2024      # priority years first
+python download_filings.py                              # everything, FY2022-FY2026
+```
+
+</div>
+
+<div align="center">
+
+⚠️ This script is for non-commercial use only and may flag your ip if used repeatedly.
+
+
+
+</div>
 
 ---
 
@@ -228,14 +256,16 @@ The `python_download/` folder contains our script for downloading company filing
 
 ### **FAAH!!!**
 
-| Member |
-|:---:|
-| **Nilabjo Biswas** |
-| **Arha Bhattacharya** |
-| **Souriddha Mandal** |
+| Member | Github url |
+|:---:| :---:|
+| **Mr-Math1729** | https://github.com/Mr-Math1729 |
+| **Arha Bhattacharya** | https://github.com/ArhaBhattacharya/ |
+| **Souriddha Mandal** | https://github.com/souriddham-prog/ |
 
 *Built for the Ellipsis 2026 Case Challenge*
-
+<div>
+By the students of Indian Statistical Institute, Kolkata course B. Stat 1st year.
+</div>
 </div>
 
 ---
