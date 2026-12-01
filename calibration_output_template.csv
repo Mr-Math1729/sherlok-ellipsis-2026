@@ -1,0 +1,46 @@
+team_id,pack_id,peer_group,flagged (yes / no),type (peer_deviation / practice_change / none),what_is_wrong,evidence_file,evidence_location
+TEAM_01,CAL-001,Auto,yes,practice_change,"The Profit After Tax (PAT) reported for FY2026 uses a comparative figure of 421.95 Cr for FY2025, which differs significantly from the 566.50 Cr PAT actually reported in the FY2025 annual report.",annual_reports_FY2022_to_FY2026.pdf,"FY2026, Page 17, Statement of profit and loss for the year ended 31 March 2026"
+TEAM_01,CAL-002,Realty,no,none,,,
+TEAM_01,CAL-003,Capital Goods,no,none,,,
+TEAM_01,CAL-004,Realty,yes,peer_deviation,"Trade receivables of 371.08 Cr on revenue of 1453.12 Cr imply ~93 collection days (Residential Developer peer median ~29 days); ageing shows 61.78 Cr overdue beyond 90 days with ECL allowance 22.78 Cr.",annual_reports_FY2022_to_FY2026.pdf,"FY2025, Page 11, Ageing of trade receivables as at 31 March 2025"
+TEAM_01,CAL-005,Capital Goods,no,none,,,
+TEAM_01,CAL-006,Realty,no,none,,,
+TEAM_01,CAL-007,Auto,no,none,,,
+TEAM_01,CAL-008,Auto,no,none,,,
+TEAM_01,CAL-009,Auto,no,none,,,
+TEAM_01,CAL-010,Capital Goods,no,none,,,
+TEAM_01,CAL-011,Realty,no,none,,,
+TEAM_01,CAL-012,Auto,no,none,,,
+TEAM_01,CAL-013,Auto,no,none,,,
+TEAM_01,CAL-014,Auto,no,none,,,
+TEAM_01,CAL-015,Auto,no,none,,,
+TEAM_01,CAL-016,Auto,no,none,,,
+TEAM_01,CAL-017,Realty,no,none,,,
+TEAM_01,CAL-018,Auto,yes,peer_deviation,The proportion of Loans and advances to total assets in FY2025 (10.82%) is higher than the median for the peer group (8.33%).,annual_reports_FY2022_to_FY2026.pdf,"FY2025, Page 14, Balance Sheet"
+TEAM_01,CAL-019,Auto,no,none,,,
+TEAM_01,CAL-020,Auto,no,none,,,
+TEAM_01,CAL-021,Capital Goods,no,none,,,
+TEAM_01,CAL-022,Capital Goods,yes,peer_deviation,The proportion of loans and advances to related parties relative to total assets (17.52%) is significantly higher than the median for comparable peers in the Industrial Equipment subgroup.,annual_reports_FY2022_to_FY2026.pdf,"FY2025, Page 14, Related party transactions"
+TEAM_01,CAL-023,Capital Goods,no,none,,,
+TEAM_01,CAL-024,Capital Goods,no,none,,,
+TEAM_01,CAL-025,Realty,no,none,,,
+TEAM_01,CAL-026,Realty,no,none,,,
+TEAM_01,CAL-027,Auto,no,none,,,
+TEAM_01,CAL-028,Capital Goods,no,none,,,
+TEAM_01,CAL-029,Realty,no,none,,,
+TEAM_01,CAL-030,Realty,no,none,,,
+TEAM_01,CAL-031,Realty,no,none,,,
+TEAM_01,CAL-032,Capital Goods,no,none,,,
+TEAM_01,CAL-033,Auto,no,none,,,
+TEAM_01,CAL-034,Realty,yes,peer_deviation,"The proportion of total assets represented by related party advances is significantly higher compared to the median peer group, suggesting a high reliance on promoter funding or non-operational asset buildup.",annual_reports_FY2022_to_FY2026.pdf,"FY2026, Page 20, Related party transactions"
+TEAM_01,CAL-035,Auto,yes,peer_deviation,The company's warranty expense as a percentage of revenue (1.28%) is significantly lower than the median for its peer group (2.33%). This suggests potential understatement of future warranty liabilities.,annual_reports_FY2022_to_FY2026.pdf,"FY2026, Page 19, Material accounting policies"
+TEAM_01,CAL-036,Realty,no,none,,,
+TEAM_01,CAL-037,Realty,no,none,,,
+TEAM_01,CAL-038,Capital Goods,no,none,,,
+TEAM_01,CAL-039,Capital Goods,yes,peer_deviation,"The average days to collect receivables (158.73 days) is significantly higher than the peer median of 123.38 days, suggesting slower working capital cycles compared to industry peers.",annual_reports_FY2022_to_FY2026.pdf,"FY2025, Page 12, Ageing of trade receivables as at 31 March 2025"
+TEAM_01,CAL-040,Capital Goods,no,none,,,
+TEAM_01,CAL-041,Capital Goods,yes,peer_deviation,The proportion of loans and advances to related parties relative to total assets (17.29%) is significantly higher than the median for comparable EPC contractors in the peer group.,annual_reports_FY2022_to_FY2026.pdf,"FY2025, Page 12, Balance Sheet"
+TEAM_01,CAL-042,Realty,no,none,,,
+TEAM_01,CAL-043,Capital Goods,no,none,,,
+TEAM_01,CAL-044,Realty,no,none,,,
+TEAM_01,CAL-045,Capital Goods,yes,peer_deviation,"The average number of days to collect receivables (99.41 days) is significantly higher than the median for the peer group (73.01 days), suggesting slower working capital cycles.",annual_reports_FY2022_to_FY2026.pdf,"FY2026, Page 15, Selected notes"

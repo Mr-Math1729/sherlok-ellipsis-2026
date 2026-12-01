@@ -1,0 +1,300 @@
+company_id,company_name,sector,fy,area,reason,details
+APOLLOTYRE,Apollo Tyres Ltd.,Auto,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,261.23 vs 261234.17
+APOLLOTYRE,Apollo Tyres Ltd.,Auto,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,11.21 vs 11213.2
+ASAHIINDIA,Asahi India Glass Ltd.,Auto,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,417726.0 vs 393.984
+ASAHIINDIA,Asahi India Glass Ltd.,Auto,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,33553.0 vs 36.782
+ASAHIINDIA,Asahi India Glass Ltd.,Auto,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,4626.47 vs 434782.0
+ASAHIINDIA,Asahi India Glass Ltd.,Auto,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,371.27 vs 38910.0
+BALKRISIND,Balkrishna Industries Ltd.,Auto,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,10412.88 vs 929.87
+BALKRISIND,Balkrishna Industries Ltd.,Auto,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,1628.37 vs 143.761
+BHARATFORG,Bharat Forge Ltd.,Auto,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,6340.0 vs 104610.78
+BHARATFORG,Bharat Forge Ltd.,Auto,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,15682.0 vs 156820.71
+BHARATFORG,Bharat Forge Ltd.,Auto,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,558957.0 vs 15123.0
+CEATLTD,Ceat Ltd.,Auto,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,931.3 vs 9313.0
+CEATLTD,Ceat Ltd.,Auto,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,11893.0 vs 1176.539
+FIEMIND,Fiem Industries Ltd,Auto,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,157225.94 vs 1572.26
+FIEMIND,Fiem Industries Ltd,Auto,FY2023,comparative_restatement_pat,unit_scale_10x_100x_artifact,9525.9 vs 952.6
+FIEMIND,Fiem Industries Ltd,Auto,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,1847.98 vs 184798.31
+FORCEMOT,Force Motors Ltd.,Auto,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,699165.0 vs 703.123
+FORCEMOT,Force Motors Ltd.,Auto,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,40169.0 vs 38.821
+FORCEMOT,Force Motors Ltd.,Auto,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,807.123 vs 807123.0
+FORCEMOT,Force Motors Ltd.,Auto,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,79.997 vs 79997.0
+GABRIEL,Gabriel India Ltd.,Auto,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,29717.0 vs 2942.14
+GABRIEL,Gabriel India Ltd.,Auto,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,16948.0 vs 132.35
+GABRIEL,Gabriel India Ltd.,Auto,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,2118.67 vs 16948.0
+JBMA,JBM Auto Ltd.,Auto,FY2023,comparative_restatement_pat,unit_scale_10x_100x_artifact,745.62 vs 156.93
+JBMA,JBM Auto Ltd.,Auto,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,125.14 vs 3214.04
+JBMA,JBM Auto Ltd.,Auto,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,1741.21 vs 193.73
+JAMNAAUTO,Jamna Auto Industries Ltd.,Auto,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,227.014 vs 2270.14
+JAMNAAUTO,Jamna Auto Industries Ltd.,Auto,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,18.032 vs 180.32
+LUMAXTECH,Lumax Auto Technologies Ltd.,Auto,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,1507.92 vs 150792.43
+LUMAXTECH,Lumax Auto Technologies Ltd.,Auto,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,132174.1 vs 1847.0
+LUMAXTECH,Lumax Auto Technologies Ltd.,Auto,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,2821.73 vs 133457.26
+LUMAXTECH,Lumax Auto Technologies Ltd.,Auto,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,1669.63 vs 9266.21
+LUMAXIND,Lumax Industries Ltd.,Auto,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,175131.1 vs 1751.31
+LUMAXIND,Lumax Industries Ltd.,Auto,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,231.95234 vs 231952.34
+LUMAXIND,Lumax Industries Ltd.,Auto,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,7.06359 vs 7063.59
+LUMAXIND,Lumax Industries Ltd.,Auto,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,263659.47 vs 263.65947
+LUMAXIND,Lumax Industries Ltd.,Auto,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,11101.83 vs 8.60774
+LUMAXIND,Lumax Industries Ltd.,Auto,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,340.04 vs 3400.0
+LUMAXIND,Lumax Industries Ltd.,Auto,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,139.91 vs 9151.04
+MSUMI,Motherson Sumi Wiring India Ltd.,Auto,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,56350.0 vs 5635.0
+MSUMI,Motherson Sumi Wiring India Ltd.,Auto,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,7068.0 vs 70574.0
+MSUMI,Motherson Sumi Wiring India Ltd.,Auto,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,83274.0 vs 8328.0
+MSUMI,Motherson Sumi Wiring India Ltd.,Auto,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,6383.0 vs 638.0
+MSUMI,Motherson Sumi Wiring India Ltd.,Auto,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,93194.0 vs 9319.0
+OLECTRA,Olectra Greentech Ltd.,Auto,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,109.076 vs 176305.86
+OLECTRA,Olectra Greentech Ltd.,Auto,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,13.921 vs 13956.48
+PRICOLLTD,Pricol Ltd.,Auto,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,187.19 vs 1902.83
+MOTHERSON,Samvardhana Motherson International Ltd.,Auto,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,787881.0 vs 78701.0
+TMPV,Tata Motors Passenger Vehicles Ltd.,Auto,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,249795.0 vs 31515.0
+TIINDIA,Tube Investments of India Ltd.,Auto,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,1603.0 vs 7144.0
+ZFCVINDIA,ZF Commercial Vehicle Control Systems India Ltd.,Auto,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,3444.59 vs 351.16
+ZFCVINDIA,ZF Commercial Vehicle Control Systems India Ltd.,Auto,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,317.67 vs 31.77
+AIAENG,AIA Engineering Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,483802.48 vs 490.87687
+AIAENG,AIA Engineering Ltd.,Capital Goods,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,105592.89 vs 105.59289
+AIAENG,AIA Engineering Ltd.,Capital Goods,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,477.18 vs 477182.26
+AIAENG,AIA Engineering Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,113.56 vs 113557.33
+APLAPOLLO,APL Apollo Tubes Ltd.,Capital Goods,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,13103.82 vs 130633.0
+APLAPOLLO,APL Apollo Tubes Ltd.,Capital Goods,FY2023,comparative_restatement_pat,unit_scale_10x_100x_artifact,618.98 vs 5573.0
+APLAPOLLO,APL Apollo Tubes Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,130633.0 vs 16213.13
+APLAPOLLO,APL Apollo Tubes Ltd.,Capital Goods,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,198.0 vs 206895.4
+AXISCADES,AXISCADES Technologies Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,814.0 vs 82758.05
+AXISCADES,AXISCADES Technologies Ltd.,Capital Goods,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,-1982.87 vs -479.82
+AEROFLEX,Aeroflex Industries Ltd.,Capital Goods,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,37529.27 vs 3217.5
+AEROFLEX,Aeroflex Industries Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,4175.15 vs 417.34
+APOLLO,Apollo Micro Systems Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,2975.26 vs 29752.6
+APOLLO,Apollo Micro Systems Ltd.,Capital Goods,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,187.38 vs 1906.79
+APOLLO,Apollo Micro Systems Ltd.,Capital Goods,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,56206.92 vs 3716.34
+APOLLO,Apollo Micro Systems Ltd.,Capital Goods,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,5724.16 vs 311.07
+ASTRAMICRO,Astra Microwave Products Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,73.496 vs 81551.57
+ASTRAMICRO,Astra Microwave Products Ltd.,Capital Goods,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,16.894 vs 6982.95
+ASTRAL,Astral Ltd.,Capital Goods,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,5189.0 vs 518.9
+AVALON,Avalon Technologies Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,945.0 vs 9447.19
+AVALON,Avalon Technologies Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,28.0 vs 280.0
+BEML,BEML Ltd.,Capital Goods,FY2023,comparative_restatement_trade_receivables,unit_scale_10x_100x_artifact,1861.36 vs 186.136
+BEML,BEML Ltd.,Capital Goods,FY2023,comparative_restatement_inventories,unit_scale_10x_100x_artifact,2072.85 vs 207.285
+BEML,BEML Ltd.,Capital Goods,FY2024,comparative_restatement_trade_receivables,unit_scale_10x_100x_artifact,123.67 vs 1236.7
+BEML,BEML Ltd.,Capital Goods,FY2024,comparative_restatement_inventories,unit_scale_10x_100x_artifact,206.14 vs 2061.41
+BALUFORGE,Balu Forge Industries Ltd.,Capital Goods,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,57009.03 vs 570.27
+BALUFORGE,Balu Forge Industries Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,9349.32 vs 93.67
+BALUFORGE,Balu Forge Industries Ltd.,Capital Goods,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,9236.17 vs 94076.04
+BALUFORGE,Balu Forge Industries Ltd.,Capital Goods,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,2038.55 vs 20385.54
+BEL,Bharat Electronics Ltd.,Capital Goods,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,3007.0 vs 300.7
+BHEL,Bharat Heavy Electricals Ltd.,Capital Goods,FY2026,comparative_restatement_trade_receivables,unit_scale_10x_100x_artifact,100.0 vs 8931.0
+BORORENEW,Borosil Renewables Ltd.,Capital Goods,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,9.48 vs 92.84
+CEMPRO,Cemindia Projects Ltd.,Capital Goods,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,771.787 vs 7718.0
+CEMPRO,Cemindia Projects Ltd.,Capital Goods,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,372.78 vs 37333.46
+CUMMINSIND,Cummins India Ltd.,Capital Goods,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,6170.92 vs 617092.0
+CUMMINSIND,Cummins India Ltd.,Capital Goods,FY2023,comparative_restatement_pat,unit_scale_10x_100x_artifact,933.74 vs 93374.0
+DIACABS,Diamond Power Infrastructure Ltd.,Capital Goods,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,1115.0 vs 111594.82
+DIACABS,Diamond Power Infrastructure Ltd.,Capital Goods,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,35.0 vs 3473.51
+DYNAMATECH,Dynamatic Technologies Ltd.,Capital Goods,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,14293.3 vs 142933.0
+DYNAMATECH,Dynamatic Technologies Ltd.,Capital Goods,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,140380.0 vs 14038.0
+DYNAMATECH,Dynamatic Technologies Ltd.,Capital Goods,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,4304.0 vs 430.4
+ELECON,Elecon Engineering Co. Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,1529.68 vs 152968.21
+ELECON,Elecon Engineering Co. Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,3555.8 vs 35558.0
+ELECON,Elecon Engineering Co. Ltd.,Capital Goods,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,340.03 vs 41510.0
+ELGIEQUIP,Elgi Equipments Ltd.,Capital Goods,FY2026,comparative_restatement_inventories,unit_scale_10x_100x_artifact,6085.0 vs 96.0
+ENGINERSIN,Engineers India Ltd.,Capital Goods,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,345676.0 vs 3232.0
+FINPIPE,Finolex Industries Ltd.,Capital Goods,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,236.59 vs 1051.33
+GALLANTT,Gallantt Ispat Ltd.,Capital Goods,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,301.7376 vs 301737.6
+GALLANTT,Gallantt Ispat Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,405670.32 vs 403.45827
+GALLANTT,Gallantt Ispat Ltd.,Capital Goods,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,422.712 vs 422711.75
+GALLANTT,Gallantt Ispat Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,225.338 vs 22533.81
+GALLANTT,Gallantt Ispat Ltd.,Capital Goods,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,3741.89 vs 429.273
+GENUSPOWER,Genus Power Infrastructures Ltd.,Capital Goods,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,281.0 vs 3498.42
+GENUSPOWER,Genus Power Infrastructures Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,939.54 vs 7517.0
+GREAVESCOT,Greaves Cotton Ltd.,Capital Goods,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,-6.28 vs -367.27
+GRINDWELL,Grindwell Norton Ltd.,Capital Goods,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,360.83 vs 38396.0
+HGINFRA,H.G. Infra Engineering Ltd.,Capital Goods,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,3419.0 vs 36152.0
+HBLENGINE,HBL Engineering Ltd.,Capital Goods,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,1236.21 vs 123577.16
+HBLENGINE,HBL Engineering Ltd.,Capital Goods,FY2023,comparative_restatement_pat,unit_scale_10x_100x_artifact,92.92 vs 8855.44
+HEGAM,HEG Advanced Materials Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,114.0 vs 2576.38
+HEGAM,HEG Advanced Materials Ltd.,Capital Goods,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,2395.0 vs 455.51
+HAL,Hindustan Aeronautics Ltd.,Capital Goods,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,2436166.0 vs 13124.0
+HAL,Hindustan Aeronautics Ltd.,Capital Goods,FY2023,comparative_restatement_pat,unit_scale_10x_100x_artifact,508650.0 vs 508.65
+HAL,Hindustan Aeronautics Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,2692.785 vs 2636056.0
+HAL,Hindustan Aeronautics Ltd.,Capital Goods,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,581.117 vs 581117.0
+HONAUT,Honeywell Automation India Ltd.,Capital Goods,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,303.066 vs 2948.0
+HONAUT,Honeywell Automation India Ltd.,Capital Goods,FY2023,comparative_restatement_pat,unit_scale_10x_100x_artifact,33.913 vs 33913.0
+HONAUT,Honeywell Automation India Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,34476.0 vs 357.584
+HONAUT,Honeywell Automation India Ltd.,Capital Goods,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,4380.0 vs 43.801
+INOXINDIA,INOX India Ltd.,Capital Goods,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,1632.0 vs 127983.0
+INOXINDIA,INOX India Ltd.,Capital Goods,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,258.0 vs 22602.86
+INOXWIND,Inox Wind Ltd.,Capital Goods,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,3702.0 vs 507.0
+INOXWIND,Inox Wind Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,1808.0 vs 38.0
+JAYNECOIND,Jayaswal Neco Industries Ltd.,Capital Goods,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,3632.0 vs 226.87
+JWL,Jupiter Wagons Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,2068.25 vs 206824.74
+JWL,Jupiter Wagons Ltd.,Capital Goods,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,364.13 vs 3641.25
+JWL,Jupiter Wagons Ltd.,Capital Goods,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,3963.0 vs 387.06
+KEI,KEI Industries Ltd.,Capital Goods,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,5726.99 vs 57411.47
+KEI,KEI Industries Ltd.,Capital Goods,FY2023,comparative_restatement_pat,unit_scale_10x_100x_artifact,376.22 vs 3760.15
+KEI,KEI Industries Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,69399.53 vs 6912.33
+KEI,KEI Industries Ltd.,Capital Goods,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,81530.96 vs 8104.08
+KEI,KEI Industries Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,5807.33 vs 581.05
+KNRCON,KNR Constructions Ltd.,Capital Goods,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,365069.73 vs 32725.92
+KNRCON,KNR Constructions Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,457.42 vs 377588.34
+KNRCON,KNR Constructions Ltd.,Capital Goods,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,75.23 vs 49883.32
+KNRCON,KNR Constructions Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,100.19 vs 493.83
+KNRCON,KNR Constructions Ltd.,Capital Goods,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,20967.0 vs 381.03
+KRN,KRN HEAT EXCHANGER AND REFRIGERATION Ltd.,Capital Goods,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,528.75 vs 52.88
+KPIL,Kalpataru Projects International Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,1656.0 vs 16361.44
+LLOYDSENGG,Lloyds Engineering Works Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,515.49 vs 31260.98
+LLOYDSENGG,Lloyds Engineering Works Ltd.,Capital Goods,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,730.17 vs 3682.31
+LLOYDSENGG,Lloyds Engineering Works Ltd.,Capital Goods,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,624.24 vs 62423.61
+LLOYDSENGG,Lloyds Engineering Works Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,108.44 vs 7983.83
+MTARTECH,MTAR Technologies Ltd.,Capital Goods,FY2023,comparative_restatement_pat,unit_scale_10x_100x_artifact,5733.47 vs 579.66
+MTARTECH,MTAR Technologies Ltd.,Capital Goods,FY2025,comparative_restatement_inventories,unit_scale_10x_100x_artifact,221.71 vs 5197.64
+MIDHANI,Mishra Dhatu Nigam Ltd.,Capital Goods,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,85949.02 vs 8594.9
+MIDHANI,Mishra Dhatu Nigam Ltd.,Capital Goods,FY2023,comparative_restatement_pat,unit_scale_10x_100x_artifact,17630.77 vs 1763.077
+MIDHANI,Mishra Dhatu Nigam Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,871.94 vs 87194.14
+MIDHANI,Mishra Dhatu Nigam Ltd.,Capital Goods,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,155.88 vs 15587.61
+MIDHANI,Mishra Dhatu Nigam Ltd.,Capital Goods,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,110.07 vs 912.63
+NBCC,NBCC (India) Ltd.,Capital Goods,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,796.484 vs 10328.38
+NBCC,NBCC (India) Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,34.436 vs 414.38
+NBCC,NBCC (India) Ltd.,Capital Goods,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,344.36 vs 47.611
+PNCINFRA,PNC Infratech Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,706.08399 vs 7956.08
+PNCINFRA,PNC Infratech Ltd.,Capital Goods,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,61.14736 vs 658.45
+PNCINFRA,PNC Infratech Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,849.79 vs 84.979
+PTCIL,PTC Industries Ltd.,Capital Goods,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,1386.7 vs 30807.4
+PARAS,Paras Defence and Space Technologies Ltd.,Capital Goods,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,1825.62 vs 18256.24
+PARAS,Paras Defence and Space Technologies Ltd.,Capital Goods,FY2023,comparative_restatement_pat,unit_scale_10x_100x_artifact,270.77 vs 2707.73
+PARAS,Paras Defence and Space Technologies Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,222.4 vs 2224.26
+PARAS,Paras Defence and Space Technologies Ltd.,Capital Goods,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,19.66 vs 359.4
+PARAS,Paras Defence and Space Technologies Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,301.85 vs 30.04
+POLYCAB,Polycab India Ltd.,Capital Goods,FY2023,comparative_restatement_pat,unit_scale_10x_100x_artifact,88300.0 vs 9173.0
+PRECWIRE,Precision Wires India Ltd.,Capital Goods,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,330.16911 vs 330169.11
+PRECWIRE,Precision Wires India Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,72.8538 vs 7285.38
+PRECWIRE,Precision Wires India Ltd.,Capital Goods,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,401483.14 vs 401.48314
+PRECWIRE,Precision Wires India Ltd.,Capital Goods,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,9004.01 vs 90.04
+RATNAMANI,Ratnamani Metals & Tubes Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,608.61 vs 4401.24
+RATNAMANI,Ratnamani Metals & Tubes Ltd.,Capital Goods,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,4853.26 vs 514.03
+SMLMAH,SML Mahindra Ltd.,Capital Goods,FY2023,comparative_restatement_trade_receivables,unit_scale_10x_100x_artifact,78.9 vs 7891.82
+SMLMAH,SML Mahindra Ltd.,Capital Goods,FY2023,comparative_restatement_inventories,unit_scale_10x_100x_artifact,296.0 vs 29599.21
+SCHNEIDER,Schneider Electric Infrastructure Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,1777.2 vs 17772.0
+SCHNEIDER,Schneider Electric Infrastructure Ltd.,Capital Goods,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,123.6 vs 1236.23
+SHAKTIPUMP,Shakti Pumps (India) Ltd.,Capital Goods,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,11846.765 vs 118467.65
+SHAKTIPUMP,Shakti Pumps (India) Ltd.,Capital Goods,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,241.0 vs 2413.18
+SHYAMMETL,Shyam Metalics and Energy Ltd.,Capital Goods,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,9530.11 vs 843.49
+SUNFLAG,Sunflag Iron & Steel Company Ltd.,Capital Goods,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,270.277 vs 269826.0
+SUNFLAG,Sunflag Iron & Steel Company Ltd.,Capital Goods,FY2023,comparative_restatement_pat,unit_scale_10x_100x_artifact,21.546 vs 21546.0
+SUNFLAG,Sunflag Iron & Steel Company Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,349.544 vs 34954.4
+SUNFLAG,Sunflag Iron & Steel Company Ltd.,Capital Goods,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,1.59227 vs 159.227
+SUNFLAG,Sunflag Iron & Steel Company Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,181.958 vs 1.81958
+SYRMA,Syrma SGS Technology Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,20921.37 vs 2048.39
+SYRMA,Syrma SGS Technology Ltd.,Capital Goods,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,1230.76 vs 123.08
+SYRMA,Syrma SGS Technology Ltd.,Capital Goods,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,1267.0 vs 38361.15
+TDPOWERSYS,TD Power Systems Ltd.,Capital Goods,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,7363.7 vs 73637.03
+TDPOWERSYS,TD Power Systems Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,84348.64 vs 8434.86
+TDPOWERSYS,TD Power Systems Ltd.,Capital Goods,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,1288.4906 vs 128849.06
+TDPOWERSYS,TD Power Systems Ltd.,Capital Goods,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,1537.1 vs 15371.0
+TECHNOE,Techno Electric & Engineering Company Ltd.,Capital Goods,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,116.25 vs 10739.0
+TECHNOE,Techno Electric & Engineering Company Ltd.,Capital Goods,FY2023,comparative_restatement_pat,unit_scale_10x_100x_artifact,26.57 vs 18159.32
+TECHNOE,Techno Electric & Engineering Company Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,104508.32 vs 10450.83
+TECHNOE,Techno Electric & Engineering Company Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,3266.57 vs 26973.59
+TEXRAIL,Texmaco Rail & Eng. Ltd.,Capital Goods,FY2023,comparative_restatement_pat,unit_scale_10x_100x_artifact,1829.45 vs 182.95
+TEXRAIL,Texmaco Rail & Eng. Ltd.,Capital Goods,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,1983.66 vs 198.37
+TEXRAIL,Texmaco Rail & Eng. Ltd.,Capital Goods,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,358.79 vs 348864.0
+TEXRAIL,Texmaco Rail & Eng. Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,112.69 vs 11269.01
+TEXRAIL,Texmaco Rail & Eng. Ltd.,Capital Goods,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,327.47 vs 4330.91
+TITAGARH,Titagarh Rail Systems Ltd.,Capital Goods,FY2023,comparative_restatement_pat,unit_scale_10x_100x_artifact,-68.55 vs 7940.62
+TITAGARH,Titagarh Rail Systems Ltd.,Capital Goods,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,3853.3 vs 385330.04
+TITAGARH,Titagarh Rail Systems Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,288.43 vs 29690.68
+TARIL,Transformers And Rectifiers (India) Ltd.,Capital Goods,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,127331.0 vs 1273.31
+TARIL,Transformers And Rectifiers (India) Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,4152.0 vs 41.52
+TARIL,Transformers And Rectifiers (India) Ltd.,Capital Goods,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,2019.38 vs 195014.0
+TARIL,Transformers And Rectifiers (India) Ltd.,Capital Goods,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,216.43 vs 18772.0
+UNIMECH,Unimech Aerospace and Manufacturing Ltd.,Capital Goods,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,6394.26 vs 26769.25
+UNIMECH,Unimech Aerospace and Manufacturing Ltd.,Capital Goods,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,1908.16 vs 8345.66
+USHAMART,Usha Martin Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,22.8 vs 424.1
+USHAMART,Usha Martin Ltd.,Capital Goods,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,406.32 vs 19.3
+VESUVIUS,Vesuvius India Ltd.,Capital Goods,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,1342.58 vs 13450.0
+VESUVIUS,Vesuvius India Ltd.,Capital Goods,FY2023,comparative_restatement_pat,unit_scale_10x_100x_artifact,1167.9 vs 11679.0
+VESUVIUS,Vesuvius India Ltd.,Capital Goods,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,21294.0 vs 2129.4
+VESUVIUS,Vesuvius India Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,356.0 vs 26452.0
+WEBELSOLAR,Websol Energy System Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,17.22 vs 2023.33
+WEBELSOLAR,Websol Energy System Ltd.,Capital Goods,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,2681.49 vs 25.86
+WEBELSOLAR,Websol Energy System Ltd.,Capital Goods,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,154.74 vs 15474.1
+WELENT,Welspun Enterprises Ltd.,Capital Goods,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,1760.05 vs 134.474
+WELENT,Welspun Enterprises Ltd.,Capital Goods,FY2023,comparative_restatement_pat,unit_scale_10x_100x_artifact,107.45 vs 9.344
+ZENTEC,Zen Technologies Ltd.,Capital Goods,FY2023,comparative_restatement_pat,unit_scale_10x_100x_artifact,2.02 vs 0.43
+ZENTEC,Zen Technologies Ltd.,Capital Goods,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,4302.75 vs 430.28
+ZENTEC,Zen Technologies Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,1292.35 vs 129.23
+ANANTRAJ,Anant Raj Ltd.,Realty,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,501.24 vs 40177.42
+ANANTRAJ,Anant Raj Ltd.,Realty,FY2023,comparative_restatement_pat,unit_scale_10x_100x_artifact,484.7 vs 5588.67
+ANANTRAJ,Anant Raj Ltd.,Realty,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,100486.16 vs 1004.86
+ANANTRAJ,Anant Raj Ltd.,Realty,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,14440.52 vs 1444.05
+ANANTRAJ,Anant Raj Ltd.,Realty,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,89668.55 vs 1520.74
+ANANTRAJ,Anant Raj Ltd.,Realty,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,13002.02 vs 265.93
+ANANTRAJ,Anant Raj Ltd.,Realty,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,210.03 vs 2100.28
+ANANTRAJ,Anant Raj Ltd.,Realty,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,42.58 vs 42154.42
+BRIGADE,Brigade Enterprises Ltd.,Realty,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,356321.0 vs 3563.0
+BRIGADE,Brigade Enterprises Ltd.,Realty,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,5074.0 vs 506415.0
+BRIGADE,Brigade Enterprises Ltd.,Realty,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,1654.0 vs 40104.0
+EMBDL,Embassy Developments Ltd.,Realty,FY2023,comparative_restatement_pat,unit_scale_10x_100x_artifact,-1367.2 vs -13673.21
+OBEROIRLTY,Oberoi Realty Ltd.,Realty,FY2023,comparative_restatement_trade_receivables,unit_scale_10x_100x_artifact,12457.67 vs 12.46
+OBEROIRLTY,Oberoi Realty Ltd.,Realty,FY2023,comparative_restatement_inventories,unit_scale_10x_100x_artifact,503608.05 vs 503.61
+OBEROIRLTY,Oberoi Realty Ltd.,Realty,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,481.88 vs 481876.95
+OBEROIRLTY,Oberoi Realty Ltd.,Realty,FY2025,comparative_restatement_pat,unit_scale_10x_100x_artifact,192.66 vs 192660.37
+OBEROIRLTY,Oberoi Realty Ltd.,Realty,FY2025,comparative_restatement_trade_receivables,unit_scale_10x_100x_artifact,20.42 vs 20420.1
+OBEROIRLTY,Oberoi Realty Ltd.,Realty,FY2025,comparative_restatement_inventories,unit_scale_10x_100x_artifact,926.12 vs 926124.43
+OBEROIRLTY,Oberoi Realty Ltd.,Realty,FY2026,comparative_restatement_trade_receivables,unit_scale_10x_100x_artifact,11266.1 vs 11.27
+OBEROIRLTY,Oberoi Realty Ltd.,Realty,FY2026,comparative_restatement_inventories,unit_scale_10x_100x_artifact,944649.8 vs 944.65
+PHOENIXLTD,Phoenix Mills Ltd.,Realty,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,369.0 vs 17954.0
+PHOENIXLTD,Phoenix Mills Ltd.,Realty,FY26,comparative_restatement_revenue,unit_scale_10x_100x_artifact,16587.0 vs 3978.0
+PURVA,Puravankara Ltd.,Realty,FY2026,comparative_restatement_pat,unit_scale_10x_100x_artifact,2014.0 vs -186.0
+SUNTECK,Sunteck Realty Ltd.,Realty,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,513.08 vs 51307.56
+SUNTECK,Sunteck Realty Ltd.,Realty,FY2024,comparative_restatement_revenue,unit_scale_10x_100x_artifact,3624.47 vs 36244.72
+SUNTECK,Sunteck Realty Ltd.,Realty,FY2024,comparative_restatement_pat,unit_scale_10x_100x_artifact,140.89 vs -1161.92
+SUNTECK,Sunteck Realty Ltd.,Realty,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,56484.68 vs 5648.47
+SUNTECK,Sunteck Realty Ltd.,Realty,FY2026,comparative_restatement_revenue,unit_scale_10x_100x_artifact,3157.0 vs 85313.4
+TARC,TARC Ltd.,Realty,FY2023,comparative_restatement_pat,unit_scale_10x_100x_artifact,1437.26 vs -14655.24
+DBREALTY,VALOR ESTATE Ltd.,Realty,FY2023,comparative_restatement_revenue,unit_scale_10x_100x_artifact,26.65 vs 385.48
+DBREALTY,VALOR ESTATE Ltd.,Realty,FY2023,comparative_restatement_pat,unit_scale_10x_100x_artifact,2178.14 vs -7.51
+DBREALTY,VALOR ESTATE Ltd.,Realty,FY2025,comparative_restatement_revenue,unit_scale_10x_100x_artifact,35747.01 vs 160941.2
+APOLLOTYRE,Apollo Tyres Ltd.,Auto,FY2023,comparative_restatement_revenue,unverified_or_boilerplate_citation,"Total (1) ... Standalone: 173,010.19... Consolidated: 245,681.30 ... Total (1) ... Standalone: 146,494.04... Consolidate"
+BHARATFORG,Bharat Forge Ltd.,Auto,FY2025,comparative_restatement_pat,unverified_or_boilerplate_citation,"FY 23-24     15,020                              18,640        13,288"
+CEATLTD,Ceat Ltd.,Auto,FY2026,comparative_restatement_revenue,unverified_or_boilerplate_citation,"Dear Shareholders, ... FY 2025-26 crossed an important milestone of Rs. 15,000 Crore and stood at Rs. 15,678 Crore,"
+EICHERMOT,Eicher Motors Ltd.,Auto,FY2023,revenue_recognition,unverified_or_boilerplate_citation,"Net Revenue from operations: 31.03.2022: 10,297.83; 31.03.2021: 8,720.35."
+HEROMOTOCO,Hero MotoCorp Ltd.,Auto,FY2026,comparative_restatement_revenue,unverified_or_boilerplate_citation,"FY25                      41,812            ₹ 47,871 crore,           Hero MotoCorp ended FY 2025-26 on a strong"
+JBMA,JBM Auto Ltd.,Auto,FY2026,comparative_restatement_revenue,unverified_or_boilerplate_citation,"Revenue from operations                                                            5,472.33"
+LUMAXIND,Lumax Industries Ltd.,Auto,FY2023,comparative_restatement_pat,unverified_or_boilerplate_citation,"Profit After Tax                                              10,308.02         4,072.47"
+MRF,MRF Ltd.,Auto,FY2025,revenue,unverified_or_boilerplate_citation,Standalone Total Income 31140 crores ... Consolidated Total Income 31654 crores.
+MARUTI,Maruti Suzuki India Ltd.,Auto,FY2026,comparative_restatement_pat,unverified_or_boilerplate_citation,"*Restated pursuant to amalgamation of wholly-owned subsidiary, Suzuki Motor Gujarat Private Limited"
+OLAELEC,Ola Electric Mobility Ltd.,Auto,FY2026,revenue_comparability,unverified_or_boilerplate_citation,"Our Revenue from Operations rose to ₹4,514 crore, reflecting both strong demand and the growing resonance of our vertica"
+PRICOLLTD,Pricol Ltd.,Auto,FY2023,comparative_restatement_revenue,unverified_or_boilerplate_citation,"Revenue from Operations: Consolidated 1,90,283.12 Lakhs (FY23) vs 1,50,006.88 Lakhs (FY22)."
+RKFORGE,Ramkrishna Forgings Ltd.,Auto,FY2025,comparative_restatement_pat,unverified_or_boilerplate_citation,"Profit After Tax (VII – VIII)                             8,650.53         40,182.01          7179.73           41,502.5"
+SJS,S.J.S. Enterprises Ltd.,Auto,FY2026,comparative_restatement_revenue,unverified_or_boilerplate_citation,"Revenue from operations: 9,550.68 (FY2026) vs 7,604.86 (FY2024-25)"
+SHRIPISTON,SPR Auto Technologies Ltd.,Auto,FY2026,comparative_restatement_revenue,unverified_or_boilerplate_citation,"Standalone ... Revenue from Operations ... 35,266"
+SCHAEFFLER,Schaeffler India Ltd.,Auto,FY2024,comparative_restatement_pat,unverified_or_boilerplate_citation,Mr. Dharmesh Arora and Mr. Amit Kalyani stepped down from the Board to pursue other professional commitments.
+SONACOMS,Sona BLW Precision Forgings Ltd.,Auto,FY2026,comparative_restatement_revenue,unverified_or_boilerplate_citation,Revenue (INR mn)                                                                                                        
+APARINDS,Apar Industries Ltd.,Capital Goods,FY2023,comparative_restatement_pat,unverified_or_boilerplate_citation,"PBT before share of profit and loss of associates and joint venture
+Exceptional Items
+-33
+PBT before share of profit and"
+ASTRAL,Astral Ltd.,Capital Goods,FY2023,comparative_restatement_pat,unverified_or_boilerplate_citation,"FY2023                                                     51,585                  FY23                                 "
+BDL,Bharat Dynamics Ltd.,Capital Goods,FY2023,comparative_restatement_revenue,unverified_or_boilerplate_citation,"FY22     FY23    FY24    FY25      FY26                            FY22    FY23     FY24      FY25    FY26
+... 
+       1"
+CGPOWER,CG Power and Industrial Solutions Ltd.,Capital Goods,FY2023,comparative_restatement_pat,unverified_or_boilerplate_citation,NET SALES & SERVICES ... 5159 ... 2526
+ENGINERSIN,Engineers India Ltd.,Capital Goods,FY2023,comparative_restatement_revenue,unverified_or_boilerplate_citation,Segment Revenue Consultancy & Engineering Projects 145750 138332 Turnkey Projects 141290 172137 Total 287040 310469
+ESCORTS,Escorts Kubota Ltd.,Capital Goods,FY2026,comparative_restatement_revenue,unverified_or_boilerplate_citation,"On a consolidated basis, our revenues grew by 5% to ` 8,849.6 crores... net profit growth of 64.8% to ` 1,049.1 crores."
+FINCABLES,Finolex Cables Ltd.,Capital Goods,FY2024,revenue_recognition,unverified_or_boilerplate_citation,"Gross Revenue * ... 4,679.2 ... 5,232.4"
+GRWRHITECH,Garware Hi-Tech Films Ltd.,Capital Goods,FY2024,revenue_recognition,unverified_or_boilerplate_citation,"Revenue from Operation ... Standalone 1,311.24 ... Consolidated 1,438.01"
+GREAVESCOT,Greaves Cotton Ltd.,Capital Goods,FY2023,comparative_restatement_revenue,unverified_or_boilerplate_citation,The Company registered total revenue of ` 1209.18 crore during the year under review as against ` 1339.10 crore in the p
+HGINFRA,H.G. Infra Engineering Ltd.,Capital Goods,FY2023,comparative_restatement_pat,unverified_or_boilerplate_citation,"total comprehensive income for the year amounted to ` 3,786.22 Million as against ` 2,363.01 Million in the previous yea"
+HAPPYFORGE,Happy Forgings Ltd.,Capital Goods,FY2025,comparative_restatement_revenue,unverified_or_boilerplate_citation,*2022-23 metrics adjusted for prior-period income
+KPIL,Kalpataru Projects International Ltd.,Capital Goods,FY2025,comparative_restatement_revenue,unverified_or_boilerplate_citation,"Revenue INR 27,143 Crores Order Book INR 65,457 Crores"
+KIRLOSBROS,Kirloskar Brothers Ltd.,Capital Goods,FY2024,comparative_restatement_revenue,unverified_or_boilerplate_citation,EBITDA (` Million) and Profit After Tax (` Million) and Revenue (Amounts in Million `)
+MTARTECH,MTAR Technologies Ltd.,Capital Goods,FY2025,comparative_restatement_pat,unverified_or_boilerplate_citation,"Total: Rs. 6760 in FY 25 compared with 5,800.33 Mn in FY 2023-24."
+NCC,NCC Ltd.,Capital Goods,FY2023,comparative_restatement_revenue,unverified_or_boilerplate_citation,"On a standalone basis, revenue stood at `17,669 crore, EBITDA is `1,448 crore and PAT is `577 crore."
+PNCINFRA,PNC Infratech Ltd.,Capital Goods,FY2023,comparative_restatement_pat,unverified_or_boilerplate_citation,"FY 2023-24                            7,699.20   FY 2023-24                                      33.10"
+PARAS,Paras Defence and Space Technologies Ltd.,Capital Goods,FY2025,comparative_restatement_revenue,unverified_or_boilerplate_citation,Revenue ... to ` 222.43 Crores... EBITDA expanding by 9% to ` 56.75 Crores and Profit after Tax growing by 32.75% to ` 3
+RRKABEL,R R Kabel Ltd.,Capital Goods,FY2026,comparative_restatement_revenue,unverified_or_boilerplate_citation,Particulars | Standalone | Consolidated | FY 2023-24 | FY 2022-23 | FY 2023-24 | FY 2022-23 (INR In Lakhs) [Page 78]
+THERMAX,Thermax Ltd.,Capital Goods,FY2024,comparative_restatement_pat,unverified_or_boilerplate_citation,Profit After Tax (PAT): 643 (FY 23-24) vs 451 (FY 22-23).
+TRANSRAILL,Transrail Lighting Ltd.,Capital Goods,FY2026,comparative_restatement_revenue,unverified_or_boilerplate_citation,"PBT: ... 3,016"
+OBEROIRLTY,Oberoi Realty Ltd.,Realty,FY2023,revenue_recognition,unverified_or_boilerplate_citation,"Total revenue 4,81,876.95 lakh         4,29,320.36 lakh"
+PRESTIGE,Prestige Estates Projects Ltd.,Realty,FY2024,comparative_restatement_revenue,unverified_or_boilerplate_citation,"Revenue (in ₹ mn) FY 22 87,720 FY 23 94,253 ... FY 26 131,955"
+SOBHA,Sobha Ltd.,Realty,FY2023,comparative_restatement_pat,unverified_or_boilerplate_citation,"Profit after Tax: Standalone 952.89 vs 1,691.48."
+SUNTECK,Sunteck Realty Ltd.,Realty,FY2023,comparative_restatement_pat,unverified_or_boilerplate_citation,"Profit/ (Loss)      (1,289.75)     1,444.34       4,467.96"
